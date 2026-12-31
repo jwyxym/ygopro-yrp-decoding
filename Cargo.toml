@@ -1,6 +1,6 @@
 [package]
 name = "ygopro-yrp-decoding"
-version = "0.1.4+5b97f8c4fb"
+version = "0.1.5+18bd93792b"
 edition = "2024"
 license = "MIT"
 authors = ["jwyxym <jwyxym@126.com>"]
@@ -11,7 +11,7 @@ repository = "https://github.com/jwyxym/ygopro-yrp-decoding"
 [dependencies]
 ygopro = { version = "0.2.1", default-features = false, features = ["koishi", "forge"] }
 ygopro-data = { version = "0.1.8", default-features = false }
-ygopro-core-wrapper = { version = "0.2.1+5b97f8c4fb", default-features = false, features = ["koishi"] }
+ygopro-core-wrapper = { version = "0.2.2+18bd93792b", default-features = false, features = ["koishi"] }
 ygopro-handler = "0.1.4"
 tokio = "1"
 tokio-stream = "0"
